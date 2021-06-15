@@ -41,11 +41,11 @@ Function | Client | Server
 **newTextField**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_align_,_x_,_y_,_w_,_h_,_callback_) | X | 
 **newCheckbox**(_id_,_mark_color_,_bsck_color_,_box_type_,_x_,_y_,_w_,_h_,_callback_) | X | 
 **newButton**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_border_size_,_border_color_,_rounded_,_x_,_y_,_w_,_h_,_callback_) | X | 
-**newList**() | X | 
-**newListItem**() | X | 
-**newDropDown**() | X | 
-**newDropDownItem**() | X | 
-**newForm**() | X | 
+**newList**(_id_,_title_,_font_,_font_size_,_font_color_,_back_color_,_x_,_y_,_w_,_h_,_callback_) | X | 
+**newListItem**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_icon_name_,_icon_color_,_w_,_h_) | X | 
+**newDropDown**(_id_,_txt_,_font_,_font_size_,_font_color_,_icon_name_,_icon_color_,_type_,_back_color_,_x_,_y_,_w_,_h_,_callback_) | X | 
+**newDropDownItem**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_icon_name_,_icon_color_,_w_,_h_) | X | 
+**newForm**(_id_,_title_,_font_,_font_size_,_font_color_,_bar_color_,_back_color_,_bar_size_,_form_type_,_icon_name_,_icon_color_,_x_,_y_,_w_,_h_,_callback_) | X | 
 **newContainer**() | TODO | 
 **linkCheckbox**() | X | 
 **setHidden**() | X | 
