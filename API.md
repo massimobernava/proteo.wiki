@@ -21,12 +21,12 @@ _table_**loadConfig**() | X | TODO
 setConfig() | TODO | TODO
 _platform_ **getPlatform**() | X |
 **getUsers**() | | TODO
-createTimer() | X | X
-startTimer() | X | X
-stopTimer() | X | X
-system() | X |
-reboot() | | X
-sendmail() | | X
+_timer_ **createTimer**(_millis_,_callback_) | X | X
+**startTimer**(_timer_) | X | X
+**stopTimer**(_timer_) | X | X
+**system**(_cmd_) | X |
+**reboot**() | | X
+**sendmail**(_to_, _from_, _cc_, _subject_, _body_) | | X
 
 ### Network
 
