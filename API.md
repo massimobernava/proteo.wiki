@@ -30,16 +30,64 @@ _timer_ **createTimer**(_millis_,_callback_) | X | X
 
 ### Network
 
+Function | Client | Server
+------------ | ------------- | -------------
+
 ### Gui
+
+Function | Client | Server
+------------ | ------------- | -------------
+**newLabel**() | X | 
+**newTextField**() | X | 
+**newCheckbox**() | X | 
+**newButton**() | X | 
+**newList**() | X | 
+**newListItem**() | X | 
+**newDropDown**() | X | 
+**newDropDownItem**() | X | 
+**newForm**() | X | 
+**newContainer**() | TODO | 
+**linkCheckbox**() | X | 
+**setHidden**() | X | 
+**setEnabled**() | X | 
+**getText**() | X | 
+**setText**() | X | 
+**checkState**() | X | 
+**setState**() | X | 
+**emptyList**() | X | 
+**addItem**() | X | 
+**setColor**() | X | 
+**infoComponent**() | X |
+**setPosition**() | X |
+**getValue**() | X |
+**getId**() | X |
 
 ### Graphics
 
+Function | Client | Server
+------------ | ------------- | -------------
+
 ### OpenCV
+
+Function | Client | Server
+------------ | ------------- | -------------
 
 ### Enet
 
+Function | Client | Server
+------------ | ------------- | -------------
+
 ### ZMQ
+
+Function | Client | Server
+------------ | ------------- | -------------
 
 ### SQLite
 
+Function | Client | Server
+------------ | ------------- | -------------
+
 ### EJDB
+
+Function | Client | Server
+------------ | ------------- | -------------
