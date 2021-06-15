@@ -37,8 +37,8 @@ Function | Client | Server
 
 Function | Client | Server
 ------------ | ------------- | -------------
-**newLabel**() | X | 
-**newTextField**() | X | 
+**newLabel**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_align_,_x_,_y_,_w_,_h_) | X | 
+**newTextField**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_align_,_x_,_y_,_w_,_h_,_callback_) | X | 
 **newCheckbox**() | X | 
 **newButton**() | X | 
 **newList**() | X | 
