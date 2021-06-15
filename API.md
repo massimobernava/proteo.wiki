@@ -39,8 +39,8 @@ Function | Client | Server
 ------------ | ------------- | -------------
 **newLabel**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_align_,_x_,_y_,_w_,_h_) | X | 
 **newTextField**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_align_,_x_,_y_,_w_,_h_,_callback_) | X | 
-**newCheckbox**() | X | 
-**newButton**() | X | 
+**newCheckbox**(_id_,_mark_color_,_bsck_color_,_box_type_,_x_,_y_,_w_,_h_,_callback_) | X | 
+**newButton**(_id_,_txt_,_font_,_font_size_,_font_color_,_back_color_,_border_size_,_border_color_,_rounded_,_x_,_y_,_w_,_h_,_callback_) | X | 
 **newList**() | X | 
 **newListItem**() | X | 
 **newDropDown**() | X | 
