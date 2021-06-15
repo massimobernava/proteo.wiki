@@ -4,7 +4,7 @@
 
 Function | Client | Server
 ------------ | ------------- | -------------
-**console**(_string_) | X | X
+[**console**(_string_)](https://github.com/massimobernava/proteo/wiki/System#console) | X | X
 _number_ **clock**() | X | X
 _boolean_ **fileExist**(_filepath_) | X | X 
 **readFile**(_filepath_,_callback_) | X | X
