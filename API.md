@@ -4,18 +4,18 @@
 
 Function | Client | Server
 ------------ | ------------- | -------------
-console(string) | X | X
-clock() | X | X
-fileExist() | X | X 
-readFile() | X | X
-writeFile() | X | X
-document() | X | X
-dir() | X | X
-isdir() | X |
-basename() | X |
-getNode() | X |
-getName() | X |
-login() | X |
+console(_string_) | X | X
+_number_ clock() | X | X
+_boolean_ fileExist(_filepath_) | X | X 
+readFile(_filepath_,_callback_) | X | X
+writeFile(_filepath_,_data_) | X | X
+_string_ document() | X | X
+_table_ dir(_path_) | X | X
+boolean isdir(_path_) | X |
+_string_ basename(_path_) | X |
+_node_ getNode(_id_) | X |
+_name_ getName(_id_) | X |
+login(_username_,_password_,_script_) | X |
 loadConfig() | X | X
 saveConfig() | X | X
 setConfig() | X |
