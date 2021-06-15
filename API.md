@@ -1,6 +1,6 @@
 ## API
 
-### System
+### [System](https://github.com/massimobernava/proteo/wiki/System)
 
 Function | Client | Server
 ------------ | ------------- | -------------
